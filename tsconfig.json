@@ -1,0 +1,26 @@
+{
+    "compilerOptions": {
+        "target": "ES2022",
+        "lib": ["ES2022", "DOM", "DOM.Iterable"],
+        "module": "ESNext",
+        "moduleResolution": "Bundler",
+        "strict": true,
+        "noEmit": true,
+        "skipLibCheck": true,
+        "types": ["vite/client", "node"],
+        "paths": {
+            "@api/*": ["./src/api/*"],
+            "@assets/*": ["./src/assets/*"],
+            "@components/*": ["./src/components/*"],
+            "@composables/*": ["./src/composables/*"],
+            "@constants/*": ["./src/constants/*"],
+            "@pages/*": ["./src/pages/*"],
+            "@router/*": ["./src/router/*"],
+            "@stores/*": ["./src/stores/*"],
+            "@styles/*": ["./src/styles/*"],
+            "@/*": ["./src/*"],
+            "@utils/*": ["./src/utils/*"]
+        }
+    },
+    "include": ["src/**/*.ts", "src/**/*.vue", "vite.config.ts"]
+}
